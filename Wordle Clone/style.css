@@ -1,0 +1,139 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #121213;
+  color: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #121213, #1a1a1c);
+}
+
+.game-shell {
+  width: min(95vw, 520px);
+  text-align: center;
+  padding: 24px 16px 20px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+  color: #b7b7b7;
+}
+
+.message {
+  min-height: 24px;
+  margin-bottom: 14px;
+  font-weight: 600;
+  color: #d7dadc;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin: 0 auto 18px;
+  max-width: 360px;
+}
+
+.tile {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 2px solid #3a3a3c;
+  border-radius: 6px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #121213;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.tile.filled {
+  border-color: #565758;
+}
+
+.tile.correct {
+  background: #538d4e;
+  border-color: #538d4e;
+}
+
+.tile.present {
+  background: #b59f3b;
+  border-color: #b59f3b;
+}
+
+.tile.absent {
+  background: #3a3a3c;
+  border-color: #3a3a3c;
+}
+
+.keyboard {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.key-row {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.key {
+  border: none;
+  border-radius: 4px;
+  padding: 12px 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #818384;
+  color: white;
+  cursor: pointer;
+  min-width: 38px;
+}
+
+.key.wide {
+  min-width: 58px;
+}
+
+.key.correct {
+  background: #538d4e;
+}
+
+.key.present {
+  background: #b59f3b;
+}
+
+.key.absent {
+  background: #3a3a3c;
+}
+
+.reset-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  background: #4f9cf6;
+  color: white;
+  cursor: pointer;
+}
+
+.reset-btn:hover,
+.key:hover {
+  filter: brightness(1.06);
+}
